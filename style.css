@@ -1,0 +1,104 @@
+/* CSS Umum */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #e0f7fa; /* Light Cyan Background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container Kalkulator */
+.calculator {
+    width: 100%;
+    max-width: 350px;
+    background-color: #a7ffeb; /* Light Teal Card */
+    border-radius: 30px;
+    padding: 20px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    display: grid;
+    gap: 15px;
+}
+
+/* Header (Nama & NIM) */
+.calculator-header {
+    text-align: center;
+    color: #004d40; /* Dark Teal Text */
+    font-weight: 600;
+    padding: 10px 0;
+    font-size: 1.1rem;
+    line-height: 1.4;
+}
+.calculator-header span {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+/* Display Area */
+.display-area {
+    background-color: #e0f2f1; /* Sangat Terang */
+    border-radius: 15px;
+    padding: 15px;
+    text-align: right;
+    min-height: 80px;
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+#display {
+    width: 100%;
+    background: none;
+    border: none;
+    font-size: 2.5rem;
+    color: #004d40;
+    outline: none;
+    padding: 0;
+    font-weight: 700;
+}
+
+/* Grid Tombol */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Style Tombol Default */
+.btn-calc {
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s, box-shadow 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.btn-calc:active {
+    transform: scale(0.95);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2) inset;
+}
+
+/* Skema Warna Tombol */
+.btn-number, .btn-decimal {
+    background-color: #b2ebf2; /* Light Blue-Green */
+    color: #004d40;
+}
+.btn-operator {
+    background-color: #4db6ac; /* Medium Teal */
+    color: white;
+}
+.btn-control {
+    background-color: #80cbc4; /* Light Teal Control */
+    color: #004d40;
+}
+.btn-equal {
+    background-color: #00c853; /* Bright Green */
+    color: white;
+}
+.zero-btn {
+    grid-column: span 2;
+}
